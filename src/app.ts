@@ -15,8 +15,6 @@ app.use(morgan('dev'));
 
 app.use('/api/v1', routes);
 
-// 404 handler or others
-
 app.use(errorMiddleware);
 
 export default app;
